@@ -1,0 +1,15 @@
+{
+  "navigation": {
+    "profile": "Profile",
+    "companies": "Companies",
+    "prueba": "Prueba",
+    "dashboards": "Dashboards",
+    "products": "Products",
+    "shipments": "Shipments",
+    "newShipment": "New Shipment",
+    "shipmentBoard": "Shipment Board",
+    "orders": "Orders",
+    "workOrders": "Work Orders",
+    "paymentOrders": "Payment Orders"
+  }
+}

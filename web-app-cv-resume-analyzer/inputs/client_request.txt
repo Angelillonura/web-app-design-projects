@@ -1,0 +1,22 @@
+===============================================================================
+CLIENT SERVICE REQUEST & SYSTEM REQUIREMENTS
+APEX SOFTWARE SYSTEMS - DIGITAL SOLUTIONS DIVISION
+===============================================================================
+
+REQUEST ID: APEX-WEB-2025-REF-WEB-APP-CV-RESUME-ANALYZER
+DATE OF INITIATION: August 20, 2025
+PROJECT NAME: AI-Assisted CV & Resume Skill Extraction Web Platform
+PRIMARY TECH STACK: JavaScript, Node.js, Express, PDF Parsing Libraries
+PROJECT LEAD: Lead Software Architect (APEX Digital Engineering Dept.)
+
+PROJECT SCOPE & OBJECTIVES:
+The APEX Digital Solutions engineering team requires a full-stack production web application for AI-Assisted CV & Resume Skill Extraction Web Platform.
+
+DESCRIPTION:
+Develop an AI-assisted resume analysis web platform designed to parse candidate CV PDFs, extract technical skills and experience metrics, match applicant profiles against job descriptions, and generate match scores.
+
+TECHNICAL SPECIFICATIONS:
+- Framework & Language: JavaScript, Node.js, Express, PDF Parsing Libraries.
+- Architecture: Modular component architecture, reactive state management, REST/GraphQL API endpoints.
+- UI/UX Standard: Responsive grid system, WCAG accessibility standards, dynamic chart visualization.
+===============================================================================

@@ -1,0 +1,2 @@
+export { ModalDetailMaterial } from './ModalDetailMaterial'
+

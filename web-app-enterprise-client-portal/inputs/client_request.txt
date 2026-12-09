@@ -1,0 +1,22 @@
+===============================================================================
+CLIENT SERVICE REQUEST & SYSTEM REQUIREMENTS
+APEX SOFTWARE SYSTEMS - DIGITAL SOLUTIONS DIVISION
+===============================================================================
+
+REQUEST ID: APEX-WEB-2025-REF-WEB-APP-ENTERPRISE-CLIENT-PORTAL
+DATE OF INITIATION: August 20, 2025
+PROJECT NAME: Enterprise Multi-Tenant Client Portal Web Application
+PRIMARY TECH STACK: Next.js 14, TypeScript, Prisma ORM, MUI, NextAuth, ApexCharts
+PROJECT LEAD: Lead Software Architect (APEX Digital Engineering Dept.)
+
+PROJECT SCOPE & OBJECTIVES:
+The APEX Digital Solutions engineering team requires a full-stack production web application for Enterprise Multi-Tenant Client Portal Web Application.
+
+DESCRIPTION:
+Develop an enterprise-grade multi-tenant client portal web application featuring interactive dashboards, FullCalendar event scheduling, Tiptap rich text documentation, ApexCharts business analytics, NextAuth role-based authentication, and Prisma database models.
+
+TECHNICAL SPECIFICATIONS:
+- Framework & Language: Next.js 14, TypeScript, Prisma ORM, MUI, NextAuth, ApexCharts.
+- Architecture: Modular component architecture, reactive state management, REST/GraphQL API endpoints.
+- UI/UX Standard: Responsive grid system, WCAG accessibility standards, dynamic chart visualization.
+===============================================================================

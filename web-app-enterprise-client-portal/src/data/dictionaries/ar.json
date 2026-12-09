@@ -1,0 +1,15 @@
+{
+  "navigation": {
+    "profile": "Profile",
+    "companies": "Companies",
+    "prueba": "Prueba",
+    "dashboards": "لوحات القيادة",
+    "products": "المنتجات",
+    "shipments": "أوامر العمل",
+    "newShipment": "أمر عمل جديد",
+    "shipmentBoard": "لوحة أوامر العمل",
+    "orders": "الطلبات",
+    "workOrders": "أوامر العمل",
+    "paymentOrders": "أوامر الدفع"
+  }
+}

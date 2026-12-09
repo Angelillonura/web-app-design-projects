@@ -1,0 +1,16 @@
+CLIENT SERVICE REQUEST & REQUIREMENTS
+Project Name: Interactive Industrial Matrix Control Panel
+Client Type: Industrial Automation & Control Systems Client
+
+1. Objective:
+Build an interactive web-based dashboard and matrix control panel to configure, visualize, and monitor N-by-M industrial node grid matrices in real time.
+
+2. Functional Requirements:
+- Pure HTML5, Vanilla CSS3, and ES6+ JavaScript implementation with zero external framework dependencies.
+- Dynamic matrix grid renderer allowing interactive cell toggling, parameter adjustments, and mode switching.
+- SVG/Canvas graphical node renderers displaying real-time status signals.
+- State export and import functionality to save matrix configurations as JSON structures.
+
+3. Aesthetic & Visual Guidelines:
+- Dark industrial theme UI with high-contrast indicator lights (green active, amber standby, red error).
+- Modular controls, smooth hover transitions, and clean desktop/tablet responsiveness.

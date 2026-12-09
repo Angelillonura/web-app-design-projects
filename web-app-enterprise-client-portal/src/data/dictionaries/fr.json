@@ -1,0 +1,15 @@
+{
+  "navigation": {
+    "profile": "Profile",
+    "companies": "Companies",
+    "prueba": "Prueba",
+    "dashboards": "Tableaux de bord",
+    "products": "Produits",
+    "shipments": "Expéditions",
+    "newShipment": "Nouvelle expédition",
+    "shipmentBoard": "Tableau des expéditions",
+    "orders": "Commandes",
+    "workOrders": "Ordres de travail",
+    "paymentOrders": "Ordres de paiement"
+  }
+}

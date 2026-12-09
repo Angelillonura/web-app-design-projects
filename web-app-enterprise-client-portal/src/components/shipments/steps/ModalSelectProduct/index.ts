@@ -1,0 +1,1 @@
+export { ModalSelectProduct } from './ModalSelectProduct'

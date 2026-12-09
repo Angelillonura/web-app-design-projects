@@ -1,0 +1,119 @@
+/* Products Table Container */
+.products-table-container {
+  box-shadow: var(--mui-customShadows-xs);
+  transition: box-shadow 0.3s ease;
+}
+
+.products-table-container:hover {
+  box-shadow: var(--mui-customShadows-sm);
+}
+
+/* Products Table Header */
+.products-table-header {
+  background: linear-gradient(
+    135deg,
+    var(--mui-palette-primary-main) 0%,
+    var(--mui-palette-primary-dark) 100%
+  );
+}
+
+.products-table-header th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.5px;
+  padding: 16px;
+  color: var(--mui-palette-primary-contrastText);
+  border-bottom: none;
+}
+
+/* Products Table Rows */
+.products-table-row {
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.products-table-row:hover {
+  background-color: var(--mui-palette-action-hover);
+  transform: translateX(2px);
+}
+
+.products-table-row.selected {
+  background-color: var(--mui-palette-action-selected);
+  border-left: 4px solid var(--mui-palette-primary-main);
+}
+
+.products-table-row.selected:hover {
+  background-color: var(--mui-palette-action-selected);
+}
+
+/* Products Table Cells */
+.products-table-cell {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--mui-palette-divider);
+}
+
+.products-table-cell:first-of-type {
+  font-weight: 500;
+}
+
+/* Empty State */
+.products-table-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+  gap: 12px;
+  min-height: 300px;
+  background-color: var(--mui-palette-background-paper);
+  border-radius: 12px;
+  border: 2px dashed var(--mui-palette-divider);
+}
+
+.products-table-empty-state i {
+  opacity: 0.5;
+  margin-bottom: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .products-table-header th {
+    font-size: 0.75rem;
+    padding: 12px 8px;
+  }
+
+  .products-table-cell {
+    padding: 10px 8px;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .products-table-container {
+    overflow-x: auto;
+  }
+
+  .products-table-header th,
+  .products-table-cell {
+    white-space: nowrap;
+  }
+}
+
+/* Animation for row selection */
+@keyframes slideIn {
+  from {
+    transform: translateX(-4px);
+    opacity: 0.8;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.products-table-row.selected {
+  animation: slideIn 0.2s ease-out;
+}

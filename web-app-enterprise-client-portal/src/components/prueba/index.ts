@@ -1,0 +1,1 @@
+export { PruebaComponent } from "./PruebaComponent";

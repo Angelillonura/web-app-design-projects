@@ -1,0 +1,1 @@
+export { ModalDetailPayment } from './Modaldetailpayment'

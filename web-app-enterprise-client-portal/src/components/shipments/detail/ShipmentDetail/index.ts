@@ -1,0 +1,2 @@
+export { ShipmentDetail } from './ShipmentDetail'
+

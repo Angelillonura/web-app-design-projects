@@ -1,0 +1,17 @@
+CLIENT SERVICE REQUEST & REQUIREMENTS
+Project Name: Industrial Stamping Press Telemetry HMI Monitoring System
+Client Type: Manufacturing Plant & Industrial Engineering Client
+
+1. Objective:
+Develop a standalone desktop Human-Machine Interface (HMI) software application for monitoring stamping and hydraulic press operations, logging cycle telemetry into a local SQLite database, displaying live pressure/temperature gauges, and providing system autostart configuration scripts.
+
+2. Functional Requirements:
+- Python 3 desktop GUI application using Tkinter/CustomTkinter.
+- Multi-threaded sensor telemetry polling loop for continuous UI responsiveness.
+- Embedded SQLite3 database logging for press cycles, error events, and operator shift records.
+- Simulation demo execution mode (`Codigo_demo.py`) with synthetic sensor telemetry generators.
+- Linux kiosk deployment scripts (`arrancar_hmi.sh`, `configurar_autostart_linux.py`).
+
+3. Visual & Safety Requirements:
+- High-visibility industrial operator dashboard with clear pressure indicators.
+- Warning alerts for out-of-tolerance sensor parameters.

@@ -1,0 +1,18 @@
+CLIENT SERVICE REQUEST & REQUIREMENTS
+Project Name: ObiDobi Agency Platform & Automated Pricing Calculator
+Client Type: Digital Media Agency & Enterprise Service Provider
+
+1. Objective:
+We require a full-stack Progressive Web Application (PWA) to showcase our agency services, provide an interactive project cost estimation calculator for potential clients, generate dynamic quote breakdowns, and manage incoming agency leads via an admin interface.
+
+2. Functional Requirements:
+- Modern Next.js (App Router) & React architecture with dynamic client/server rendering.
+- Interactive service catalog with multi-category filters.
+- Real-time project cost calculator with custom tier multipliers, urgency add-ons, and downloadable quote summaries.
+- PostgreSQL database integration via Supabase for persistent quote tracking, service pricing tables, and user inquiry logging.
+- PWA offline service worker support with installable manifest.
+
+3. Aesthetic & UI Requirements:
+- Premium dark glassmorphism theme using Tailwind CSS.
+- Smooth card animations, micro-interactions, and mobile-first responsive layout.
+- Clear visual hierarchy with prominent CTA buttons.
